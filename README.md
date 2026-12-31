@@ -1,6 +1,7 @@
 # `aegis-task-orchestrator`
 
-[![CI](https://github.com/luck-tian/aegis-task-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/luck-tian/aegis-task-orchestrator/actions/workflows/ci.yml)
+[![CI](https://github.com/htianlabs/aegis-task-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/htianlabs/aegis-task-orchestrator/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/htianlabs/aegis-task-orchestrator?color=brightgreen)](https://github.com/htianlabs/aegis-task-orchestrator/releases)
 [![Go](https://img.shields.io/badge/Go-1.22%2B-00ADD8.svg)](./go.mod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
