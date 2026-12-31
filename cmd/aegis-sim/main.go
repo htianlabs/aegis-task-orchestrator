@@ -6,7 +6,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luck-tian/aegis-task-orchestrator/orchestrator"
+	"github.com/htianlabs/aegis-task-orchestrator/orchestrator"
 )
 
 func main() {
